@@ -1,0 +1,15 @@
+name: mason_ui
+publish_to: none
+
+environment:
+  sdk: ">=3.14.2 <4.0.0"
+
+dev_dependencies:
+  melos: ^8.11.0
+
+workspace:
+  - packages/mason_ui_core
+  - packages/mason_ui_tokens
+  - packages/mason_ui_theme
+  - packages/mason_ui_components
+  - apps/showcase
